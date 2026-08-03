@@ -1,0 +1,34 @@
+name: jk_bms_ble_gateway
+description: A Flutter background gateway app to bridge Jikong BMS BLE data to Home Assistant MQTT.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # BLE communication
+  flutter_blue_plus: ^1.31.0
+
+  # MQTT client for Home Assistant Integration
+  mqtt_client: ^10.2.0
+
+  # Background service for constant monitoring
+  flutter_background_service: ^5.0.6
+  flutter_background_service_android: ^1.2.0
+
+  # Settings storage
+  shared_preferences: ^2.2.3
+
+  # UI Helper
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
